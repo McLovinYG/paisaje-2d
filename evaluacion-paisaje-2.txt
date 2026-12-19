@@ -1,0 +1,43 @@
+📝 Evaluación Grupal T1 – Paisaje 2D con OpenGL
+Título del trabajo:
+“Paisaje 2D: Sol, Montañas y Lago”
+
+Número máximo de integrantes:
+Hasta 8 estudiantes por grupo.
+
+
+
+Objetivo del trabajo:
+Cada grupo deberá desarrollar una escena gráfica en 2D utilizando OpenGL, aplicando correctamente las primitivas geométricas vistas en clase, así como el manejo de colores por vértice e interpolación. Esta actividad tiene como finalidad evaluar la comprensión y correcta implementación del pipeline gráfico básico en 2D, así como fomentar el trabajo colaborativo.
+
+
+
+Requerimientos mínimos del paisaje:
+La escena debe incluir los siguientes elementos:
+
+Cielo degradado (con GL_QUADS y colores interpolados).
+Al menos tres montañas (con GL_TRIANGLES y diferentes colores).
+Un lago en la parte inferior (con GL_POLYGON y diferentes tonos de azul).
+Una línea del horizonte (usando GL_LINE_STRIP).
+Al menos dos árboles (combinando GL_QUADS y GL_TRIANGLES).
+Sistema de coordenadas ortogonales con gluOrtho2D(0,1000, 0,700).
+Manejo adecuado de colores por vértice (para generar degradados e interpolaciones).
+Entrega:
+Cada grupo debe entregar un archivo main.cpp funcional, que compile sin errores.
+El código debe estar ordenado, comentado y estructurado en funciones.
+Se permite añadir elementos extra que mejoren visualmente la escena, siempre que no interfieran con los requerimientos básicos.
+⚠️ IMPORTANTE: La entrega del código no garantiza una nota por sí sola.
+
+Sustentación obligatoria:
+La nota de la evaluación T1 se basa en la sustentación grupal del proyecto. Cada estudiante deberá demostrar dominio sobre lo implementado y comprender lo siguiente:
+
+¿Qué primitivas se utilizaron y por qué?
+¿Cómo se aplicaron los colores y cómo se logra la interpolación?
+¿Qué rol cumplen glBegin/glEnd, glColor, gluOrtho2D, y otras funciones?
+¿Cómo se organizaron como grupo para dividir el trabajo?
+¿Qué desafíos encontraron y cómo los resolvieron?
+Durante la sustentación, se podrán hacer preguntas específicas a cualquier integrante del grupo. Todos deben estar preparados para explicar al menos una parte del código.
+
+Los envíos luego de la Fecha de vencimiento tendrán una penalización de 5 puntos.
+
+Es importante especificar los porcentajes de participación del proyecto.
